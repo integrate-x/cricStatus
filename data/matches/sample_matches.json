@@ -1,0 +1,66 @@
+{
+  "dataset_name": "CricketIQ Sample Dataset",
+  "dataset_status": "DEMO DATA - illustrative sample matches, not historical records",
+  "matches": [
+    {
+      "match_id": "CIQ001",
+      "date": "2026-12-12",
+      "format": "T20",
+      "venue": "CricketIQ Arena",
+      "team1": "River City Royals",
+      "team2": "Metro Strikers",
+      "winner": "River City Royals",
+      "innings": [
+        {"team": "River City Royals", "runs": 186, "wickets": 6, "overs": 20.0, "extras": 9, "over_runs": [8, 7, 12, 5, 10, 9, 11, 6, 14, 8, 7, 13, 9, 10, 11, 6, 8, 12, 10, 10]},
+        {"team": "Metro Strikers", "runs": 172, "wickets": 8, "overs": 20.0, "extras": 12, "over_runs": [6, 9, 8, 11, 7, 10, 5, 13, 8, 7, 12, 9, 6, 11, 10, 8, 7, 12, 6, 7]}
+      ],
+      "players": [
+        {"player": "Arjun Mehta", "team": "River City Royals", "runs": 78, "balls_faced": 46, "fours": 7, "sixes": 3, "wickets": 0, "runs_conceded": 0, "overs_bowled": 0.0},
+        {"player": "Kabir Shah", "team": "River City Royals", "runs": 42, "balls_faced": 28, "fours": 4, "sixes": 1, "wickets": 2, "runs_conceded": 31, "overs_bowled": 4.0},
+        {"player": "Rohan Das", "team": "River City Royals", "runs": 21, "balls_faced": 15, "fours": 2, "sixes": 0, "wickets": 3, "runs_conceded": 28, "overs_bowled": 4.0},
+        {"player": "Dev Malhotra", "team": "Metro Strikers", "runs": 64, "balls_faced": 41, "fours": 6, "sixes": 2, "wickets": 0, "runs_conceded": 0, "overs_bowled": 0.0},
+        {"player": "Ishan Roy", "team": "Metro Strikers", "runs": 38, "balls_faced": 30, "fours": 3, "sixes": 1, "wickets": 1, "runs_conceded": 34, "overs_bowled": 4.0},
+        {"player": "Nikhil Sen", "team": "Metro Strikers", "runs": 18, "balls_faced": 14, "fours": 1, "sixes": 1, "wickets": 2, "runs_conceded": 29, "overs_bowled": 4.0}
+      ]
+    },
+    {
+      "match_id": "CIQ002",
+      "date": "2026-12-08",
+      "format": "T20",
+      "venue": "Harbour Ground",
+      "team1": "Metro Strikers",
+      "team2": "Coastal Kings",
+      "winner": "Coastal Kings",
+      "innings": [
+        {"team": "Metro Strikers", "runs": 164, "wickets": 7, "overs": 20.0, "extras": 8, "over_runs": [7, 6, 9, 8, 12, 7, 10, 9, 6, 11, 8, 7, 12, 8, 9, 6, 7, 11, 9, 7]},
+        {"team": "Coastal Kings", "runs": 165, "wickets": 5, "overs": 19.2, "extras": 6, "over_runs": [8, 7, 11, 6, 9, 12, 8, 7, 10, 9, 6, 11, 8, 7, 10, 9, 6, 8, 11, 7]}
+      ],
+      "players": [
+        {"player": "Dev Malhotra", "team": "Metro Strikers", "runs": 71, "balls_faced": 48, "fours": 8, "sixes": 2, "wickets": 0, "runs_conceded": 0, "overs_bowled": 0.0},
+        {"player": "Ishan Roy", "team": "Metro Strikers", "runs": 31, "balls_faced": 24, "fours": 2, "sixes": 1, "wickets": 2, "runs_conceded": 26, "overs_bowled": 4.0},
+        {"player": "Vikram Joshi", "team": "Coastal Kings", "runs": 83, "balls_faced": 52, "fours": 9, "sixes": 3, "wickets": 0, "runs_conceded": 0, "overs_bowled": 0.0},
+        {"player": "Aarav Nair", "team": "Coastal Kings", "runs": 29, "balls_faced": 21, "fours": 2, "sixes": 1, "wickets": 3, "runs_conceded": 24, "overs_bowled": 4.0}
+      ]
+    },
+    {
+      "match_id": "CIQ003",
+      "date": "2026-12-03",
+      "format": "T20",
+      "venue": "University Oval",
+      "team1": "Coastal Kings",
+      "team2": "River City Royals",
+      "winner": "River City Royals",
+      "innings": [
+        {"team": "Coastal Kings", "runs": 151, "wickets": 9, "overs": 20.0, "extras": 10, "over_runs": [5, 8, 7, 10, 6, 9, 8, 5, 11, 7, 6, 10, 8, 6, 9, 7, 5, 10, 8, 6]},
+        {"team": "River City Royals", "runs": 155, "wickets": 4, "overs": 18.5, "extras": 7, "over_runs": [7, 9, 6, 8, 10, 7, 11, 5, 8, 9, 7, 10, 6, 8, 9, 7, 8, 8, 10]}
+      ],
+      "players": [
+        {"player": "Vikram Joshi", "team": "Coastal Kings", "runs": 57, "balls_faced": 43, "fours": 5, "sixes": 2, "wickets": 0, "runs_conceded": 0, "overs_bowled": 0.0},
+        {"player": "Aarav Nair", "team": "Coastal Kings", "runs": 24, "balls_faced": 18, "fours": 2, "sixes": 1, "wickets": 1, "runs_conceded": 33, "overs_bowled": 4.0},
+        {"player": "Arjun Mehta", "team": "River City Royals", "runs": 69, "balls_faced": 44, "fours": 6, "sixes": 3, "wickets": 0, "runs_conceded": 0, "overs_bowled": 0.0},
+        {"player": "Rohan Das", "team": "River City Royals", "runs": 19, "balls_faced": 13, "fours": 1, "sixes": 1, "wickets": 3, "runs_conceded": 22, "overs_bowled": 4.0}
+      ]
+    }
+  ]
+}
+
